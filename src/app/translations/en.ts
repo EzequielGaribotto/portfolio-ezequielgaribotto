@@ -347,15 +347,16 @@ export const en: Translations = {
       location: "Remote",
       description:
         "Solo design, development and deployment of a multi-tenant SaaS web application for racket stringing workshops and tournament management, combining a Vue 3 + Vite frontend with a serverless Supabase backend, built with a custom agent harness.\n\n" +
-        "• Engineered a dual-mode architecture (Tournament / Shop) with 23 Pinia stores, 45+ views, 230+ components and 70+ composables in Vue 3 + TypeScript\n" +
-        "• Enforced tenant/role data isolation with 180+ Row-Level Security policies, server-side price validation and atomic operations, plus TOTP MFA with AAL2 enforced at the database level\n" +
+        "• Engineered a dual-mode architecture (Tournament / Shop) with 25 Pinia stores, 50+ views, 280+ components and 90+ composables in Vue 3 + TypeScript\n" +
+        "• Enforced tenant/role data isolation with 210+ Row-Level Security policies, server-side price validation and atomic operations, plus TOTP MFA with AAL2 enforced at the database level\n" +
         "• Implemented RBAC across 2 modes, 3 roles and 29 features with 130+ granular permissions\n" +
-        "• Built a serverless backend of 23 Deno Edge Functions and 80+ transactional PL/pgSQL RPCs covering user lifecycle, authentication flows, email delivery, demo provisioning and automatic tenant provisioning via Stripe webhooks (4 plans, GRSA member discounts)\n" +
+        "• Built a serverless backend of 19 Deno Edge Functions and 100+ transactional PL/pgSQL RPCs covering user lifecycle, authentication flows, email delivery and automatic tenant provisioning via Stripe webhooks (4 plans, pay-per-tournament credits on an idempotent ledger, GRSA member discounts)\n" +
         "• Implemented invoicing: server-allocated consecutive invoice numbers, immutable issued invoices enforced by database triggers with rectificative-invoice corrections, and invoice formats for 7 countries\n" +
         "• Developed data pipelines: scheduled weekly ingestion of public datasets with pg_cron and Edge Functions, a configurable report engine, retention-based snapshots with restore, and an import pipeline with column auto-detection, split detection, catalog deduplication and confidence scoring\n" +
         "• Delivered optimized UX for live tournaments: keyboard-first order entry with auto-jump between fields, one-click receipt/label printing via QZ Tray and ESC/POS (no browser print dialog) and Supabase Realtime sync with store-level caching\n" +
-        "• Maintained quality with 1,500+ automated tests, 8 GitHub Actions CI/CD workflows and from-scratch migration validation; localized the UI in 6 languages with a per-tenant translation override system\n" +
-        "• Built a custom agent harness: subagents, skills, hooks and persistent memory, with 7 MCP servers (Supabase, GitHub, Stripe, Context7, Chrome DevTools, Hostinger, Laravel Boost) under least-privilege access\n" +
+        "• Made the app an offline-first PWA with responsive phone/tablet layouts: shop orders, vouchers and prices work without a connection; queued writes replay on reconnect and conflicts are resolved across devices\n" +
+        "• Maintained quality with 2,200+ automated tests, 10 GitHub Actions CI/CD workflows, from-scratch migration validation and production monitoring (metrics endpoint, alert rules, uptime checks); localized the UI in 6 languages with a per-tenant translation override system\n" +
+        "• Built a custom agent harness: subagents, skills, hooks, persistent memory and a UI element picker for exact screen context, with 7 MCP servers (Supabase, GitHub, Stripe, Context7, Chrome DevTools, Hostinger, Laravel Boost) under least-privilege access\n" +
         "• In progress: RAG assistant hardened against prompt injection, LLM-assisted data import and analytics, and Python pipelines aggregating public tennis data",
     }
   },

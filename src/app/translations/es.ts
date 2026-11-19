@@ -348,15 +348,16 @@ export const es: Translations = {
       location: "Remoto",
       description:
         "Diseño, desarrollo y despliegue en solitario de una aplicación web SaaS multi-tenant para talleres de encordado de raquetas y gestión de torneos, combinando un frontend Vue 3 + Vite con un backend serverless en Supabase, construida con un agent harness propio.\n\n" +
-        "• Diseñé una arquitectura dual (Torneo / Tienda) con 23 Pinia stores, 45+ vistas, 230+ componentes y 70+ composables en Vue 3 + TypeScript\n" +
-        "• Apliqué aislamiento de datos por tenant/rol con 180+ políticas de Row-Level Security, validación de precios del lado del servidor y operaciones atómicas, además de MFA TOTP con AAL2 exigido a nivel de base de datos\n" +
+        "• Diseñé una arquitectura dual (Torneo / Tienda) con 25 Pinia stores, 50+ vistas, 280+ componentes y 90+ composables en Vue 3 + TypeScript\n" +
+        "• Apliqué aislamiento de datos por tenant/rol con 210+ políticas de Row-Level Security, validación de precios del lado del servidor y operaciones atómicas, además de MFA TOTP con AAL2 exigido a nivel de base de datos\n" +
         "• Implementé RBAC con 2 modos, 3 roles y 29 features con 130+ permisos granulares\n" +
-        "• Construí un backend serverless con 23 Edge Functions en Deno y 80+ RPCs transaccionales en PL/pgSQL que cubren ciclo de vida de usuarios, autenticación, envío de emails, provisionamiento demo y provisionamiento automático de tenants mediante webhooks de Stripe (4 planes, descuentos para miembros GRSA)\n" +
+        "• Construí un backend serverless con 19 Edge Functions en Deno y 100+ RPCs transaccionales en PL/pgSQL que cubren ciclo de vida de usuarios, autenticación, envío de emails y provisionamiento automático de tenants mediante webhooks de Stripe (4 planes, créditos de pago por torneo en un ledger idempotente, descuentos para miembros GRSA)\n" +
         "• Implementé facturación: numeración consecutiva asignada por el servidor, facturas emitidas inmutables garantizadas por triggers de base de datos con correcciones mediante facturas rectificativas y formatos de factura para 7 países\n" +
         "• Desarrollé pipelines de datos: ingesta semanal programada de datasets públicos con pg_cron y Edge Functions, un motor de informes configurable, snapshots con retención y restauración, y un pipeline de importación con auto-detección de columnas, detección de splits, de-duplicación de catálogo y confidence scoring\n" +
         "• Entregué una UX optimizada para torneos en vivo: entrada de pedidos orientada a teclado con salto automático entre campos, impresión de recibos y etiquetas con un clic mediante QZ Tray y ESC/POS (sin diálogo de impresión del navegador) y sincronización con Supabase Realtime con caché a nivel de store\n" +
-        "• Mantuve la calidad con 1.500+ tests automatizados, 8 workflows de CI/CD en GitHub Actions y validación de migraciones desde cero; localicé la interfaz en 6 idiomas con un sistema de overrides de traducciones por tenant\n" +
-        "• Construí un agent harness propio: subagentes, skills, hooks y memoria persistente, con 7 servidores MCP (Supabase, GitHub, Stripe, Context7, Chrome DevTools, Hostinger, Laravel Boost) con acceso de mínimo privilegio\n" +
+        "• Convertí la app en una PWA offline-first adaptada a móvil y tablet: pedidos de tienda, bonos y precios funcionan sin conexión; las escrituras en cola se reenvían al reconectar y los conflictos se resuelven entre dispositivos\n" +
+        "• Mantuve la calidad con 2.200+ tests automatizados, 10 workflows de CI/CD en GitHub Actions, validación de migraciones desde cero y monitorización en producción (métricas, reglas de alerta, checks de disponibilidad); localicé la interfaz en 6 idiomas con un sistema de overrides de traducciones por tenant\n" +
+        "• Construí un agent harness propio: subagentes, skills, hooks, memoria persistente y un selector de elementos de la UI para dar contexto exacto de pantalla, con 7 servidores MCP (Supabase, GitHub, Stripe, Context7, Chrome DevTools, Hostinger, Laravel Boost) con acceso de mínimo privilegio\n" +
         "• En curso: asistente RAG reforzado frente a prompt injection, importación de datos y generación de analíticas asistidas por LLM, y pipelines en Python que agregan datos públicos de tenis",
     }
   },
