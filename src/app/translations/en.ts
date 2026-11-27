@@ -119,13 +119,13 @@ export const en: Translations = {
       dataEngineering: "In this project:\n• Scraping of 10+ RSS feeds\n• ETL pipeline with XML parsing",
     },
     "ia-bigdata": {
-      aiEngineering: "In this project:\n• CNNs with Keras and PyTorch\n• House-price models (Random Forest, XGBoost, grid search) served through a Flask API\n• In progress: capstone with regression and clustering on e-commerce data",
+      aiEngineering: "In this project:\n• CNNs with Keras and PyTorch\n• House-price models (Random Forest, XGBoost, grid search) served through a Flask API\n• Capstone: daily sales forecasting (time-dependent regression) and customer segmentation (clustering)",
     },
     "shoppingcart-chatbot": {
       appliedAI: "In this project:\n• LangGraph chatbot with a full purchase flow: intent recognition, conversation state, validation and automated tests",
     },
     "linkia": {
-      aiEngineering: "In this program:\n• CNNs with Keras and PyTorch\n• House-price models (Random Forest, XGBoost, grid search) served through a Flask API\n• In progress: capstone with regression and clustering on e-commerce data",
+      aiEngineering: "In this program:\n• CNNs with Keras and PyTorch\n• House-price models (Random Forest, XGBoost, grid search) served through a Flask API\n• Capstone: daily sales forecasting (time-dependent regression) and customer segmentation (clustering)",
     },
   },
   scopeStatus: {
@@ -277,7 +277,7 @@ export const en: Translations = {
     },
     iaBigData: {
       title: "AI & Big Data Specialization Portfolio",
-      description: "Learning repository of the Specialization in AI and Big Data: machine learning, deep learning (CNNs with Keras and PyTorch), house-price models (Random Forest, XGBoost) served through a Flask API, and a capstone on regression and clustering (in progress).",
+      description: "Learning repository of the Specialization in AI and Big Data: machine learning, deep learning (CNNs with Keras and PyTorch), house-price models (Random Forest, XGBoost) served through a Flask API, and a capstone on daily sales forecasting (time-dependent regression) and customer segmentation (clustering).",
       footer: "Learning Project",
       startDate: "December 2025",
       endDate: "December 2026",
@@ -348,16 +348,16 @@ export const en: Translations = {
       description:
         "Solo design, development and deployment of a multi-tenant SaaS web application for racket stringing workshops and tournament management, combining a Vue 3 + Vite frontend with a serverless Supabase backend, built with a custom agent harness.\n\n" +
         "• Engineered a dual-mode architecture (Tournament / Shop) with 25 Pinia stores, 50+ views, 280+ components and 90+ composables in Vue 3 + TypeScript\n" +
-        "• Enforced tenant/role data isolation with 210+ Row-Level Security policies, server-side price validation and atomic operations, plus TOTP MFA with AAL2 enforced at the database level\n" +
+        "• Enforced tenant/role data isolation with 210+ Row-Level Security policies, server-side price validation and atomic operations, TOTP MFA with AAL2 enforced at the database level, rate-limited Edge Functions, HMAC-hashed PINs and an enforced CSP verified end-to-end with Playwright\n" +
         "• Implemented RBAC across 2 modes, 3 roles and 29 features with 130+ granular permissions\n" +
         "• Built a serverless backend of 19 Deno Edge Functions and 100+ transactional PL/pgSQL RPCs covering user lifecycle, authentication flows, email delivery and automatic tenant provisioning via Stripe webhooks (4 plans, pay-per-tournament credits on an idempotent ledger, GRSA member discounts)\n" +
         "• Implemented invoicing: server-allocated consecutive invoice numbers, immutable issued invoices enforced by database triggers with rectificative-invoice corrections, and invoice formats for 7 countries\n" +
         "• Developed data pipelines: scheduled weekly ingestion of public datasets with pg_cron and Edge Functions, a configurable report engine, retention-based snapshots with restore, and an import pipeline with column auto-detection, split detection, catalog deduplication and confidence scoring\n" +
         "• Delivered optimized UX for live tournaments: keyboard-first order entry with auto-jump between fields, one-click receipt/label printing via QZ Tray and ESC/POS (no browser print dialog) and Supabase Realtime sync with store-level caching\n" +
         "• Made the app an offline-first PWA with responsive phone/tablet layouts: shop orders, vouchers and prices work without a connection; queued writes replay on reconnect and conflicts are resolved across devices\n" +
-        "• Maintained quality with 2,200+ automated tests, 10 GitHub Actions CI/CD workflows, from-scratch migration validation and production monitoring (metrics endpoint, alert rules, uptime checks); localized the UI in 6 languages with a per-tenant translation override system\n" +
-        "• Built a custom agent harness: subagents, skills, hooks, persistent memory and a UI element picker for exact screen context, with 7 MCP servers (Supabase, GitHub, Stripe, Context7, Chrome DevTools, Hostinger, Laravel Boost) under least-privilege access\n" +
-        "• In progress: RAG assistant hardened against prompt injection, LLM-assisted data import and analytics, and Python pipelines aggregating public tennis data",
+        "• Maintained quality and observability with 2,200+ automated tests, 10 GitHub Actions CI/CD workflows, from-scratch migration validation, client/server error capture and production monitoring (metrics endpoint, alert rules, uptime checks); localized the UI in 6 languages with a per-tenant translation override system\n" +
+        "• Built a custom agent harness: subagents, skills, hooks, token-cost reporting per release gate, persistent memory and a UI element picker for exact screen context, with 7 MCP servers (Supabase, GitHub, Stripe, Context7, Chrome DevTools, Hostinger, Laravel Boost) under least-privilege access\n" +
+        "• Drive the product roadmap by combining LLM-assisted competitor analysis (structured feature comparisons, gaps and next-step insights) with my own ideas and interpretation; in progress: RAG assistant hardened against prompt injection, LLM-assisted data import and analytics, and Python pipelines aggregating public tennis data",
     }
   },
   training: {
@@ -383,7 +383,7 @@ export const en: Translations = {
       location: "Remote",
       description: "Specialization in artificial intelligence and big data, focused on AI engineering and agentic development on top of machine learning and big data foundations.\n\n" +
         "• Hands-on: CNNs (Keras, PyTorch) and house-price models (XGBoost, grid search) served through a Flask API\n" +
-        "• Capstone in progress: regression and clustering on 540K e-commerce records\n" +
+        "• Capstone: daily sales forecasting (time-dependent regression) and customer segmentation (clustering)\n" +
         "• Modules: AI programming, machine learning systems, applied big data, AI models, big data systems and an AI and big data project\n\n" +
         "Grade: 9",
     },
