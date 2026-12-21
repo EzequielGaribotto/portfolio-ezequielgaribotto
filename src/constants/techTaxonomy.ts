@@ -9,7 +9,7 @@ export const TAG_CHILDREN: Record<string, string[]> = {
   // Scope beans: their children may have children of their own (resolved recursively)
   "Applied AI": ["LLM", "Generative AI", "Conversational AI", "NLP"],
   "AI Engineering": ["Machine Learning", "Deep Learning", "NLP"],
-  "Agentic Development": ["Agent Harness", "MCP", "Claude Code", "Subagents"],
+  "Agentic Development": ["Agent Harness", "MCP", "Claude Code", "Codex", "T3 Code", "Subagents"],
   "Data Engineering": ["ETL", "Data Processing", "Big Data", "pg_cron", "Edge Functions"],
   "Python": [
     "Pandas", "NumPy", "scikit-learn", "PyTorch", "TensorFlow", "Keras", "XGBoost", "Polars", "PySpark",

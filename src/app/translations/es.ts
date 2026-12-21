@@ -7,7 +7,7 @@ export const es: Translations = {
   ...baseTranslations,
   meta: {
     title: "Ezequiel Garibotto - Portfolio",
-    description: "Desarrollador Junior Full-Stack de IA Aplicada. Creé en solitario ProString Manage, un SaaS en producción. Python, TypeScript, Vue, Supabase y APIs de LLM."
+    description: "Ingeniero de IA aplicada y creador de ProString Manage. Desarrollo software full-stack y herramientas para equipos que trabajan con agentes de IA."
   },
   navigation: {
     profile: "Perfil",
@@ -70,7 +70,7 @@ export const es: Translations = {
     title: "Ezequiel Garibotto",
     proof: "Creé en solitario ProString Manage, un SaaS en producción",
     proofLink: "ProString Manage",
-    description: "Desarrollador Junior Full-Stack de IA\u00a0Aplicada | AI\u00a0Engineering, Backend & Datos",
+    description: "Ingeniero de IA Aplicada | Desarrollo de Software Asistido por IA | Ingeniería Full-Stack",
     photoAlt: "Foto de Ezequiel Garibotto",
     availability: "Barcelona, España · Abierto a España, UE y remoto",
     scopesLabel: "Áreas de trabajo",
@@ -104,14 +104,14 @@ export const es: Translations = {
     appliedAI: "Ejemplos de mis proyectos:\n• Facts: resúmenes de noticias neutrales generados con LLM dentro de una app Android\n• Chatbot de carrito de compra con LangGraph: reconocimiento de intención, estado de la conversación y validación",
     aiEngineering: "Ejemplos de mis proyectos:\n• AI & Big Data: CNNs con Keras y PyTorch\n• Modelos de precios de vivienda (Random Forest, XGBoost, grid search) servidos con una API Flask\n• Facts: pipeline de embeddings y clustering semántico sobre más de 10 feeds de noticias",
     agenticAI: "Ejemplos de mis proyectos:\n• Ninguno construido todavía\n• Planificado para ProString: los reportes de bug críticos disparan un arreglo propuesto por un LLM que reviso y apruebo, y las incidencias, emails y feedback se envían a la persona o grupo adecuado",
-    agenticDevelopment: "Ejemplos de mis proyectos:\n• ProString: agent harness propio con subagentes, skills, hooks y memoria persistente\n• 7 servidores MCP con acceso de mínimo privilegio (Supabase, GitHub, Stripe, Context7, Chrome DevTools, Hostinger, Laravel Boost)\n• Informes de coste de tokens por cada puerta de release\n• Análisis de competencia asistido por LLM que alimenta la hoja de ruta",
+    agenticDevelopment: "Ejemplos de mis proyectos:\n• ProString: agent harness propio con subagentes, skills, hooks y memoria persistente\n• Uso Claude Code, Codex y T3 Code con un lanzador local para gestionar sesiones. Los hooks transfieren contexto entre sesiones y solicitan autorización para acciones sensibles de T3 Code.\n• Creé Equipo, un tablero Kanban donde los compañeros sin perfil técnico detallan requisitos y aportan comentarios. Una skill permite a los agentes de IA leer las tareas de producción directamente.\n• 7 servidores MCP con acceso de mínimo privilegio (Supabase, GitHub, Stripe, Context7, Chrome DevTools, Hostinger, Laravel Boost)\n• Informes de coste de tokens por cada puerta de release\n• Análisis de competencia asistido por LLM que alimenta la hoja de ruta",
     dataEngineering: "Ejemplos de mis proyectos:\n• Facts: scraping de más de 10 feeds RSS y un pipeline ETL con parseo XML\n• ProString: ingesta semanal de datasets públicos con pg_cron y Edge Functions\n• ProString: pipeline de importación con detección de columnas, de-duplicación de catálogo y puntuación de confianza",
   },
   projectTagHints: {
     "prostring": {
       appliedAI: "En este proyecto:\n• En curso: asistente de ayuda con RAG\n• En curso: importación de datos y analíticas asistidas por LLM",
       agenticAI: "En este proyecto:\n• Planificado: los reportes de bug críticos disparan un arreglo propuesto por un LLM que reviso y apruebo\n• Planificado: incidencias, emails y feedback enviados a la persona o grupo adecuado",
-      agenticDevelopment: "En este proyecto:\n• Agent harness propio: subagentes, skills, hooks y memoria persistente\n• 7 servidores MCP con acceso de mínimo privilegio (Supabase, GitHub, Stripe, Context7, Chrome DevTools, Hostinger, Laravel Boost)\n• Informes de coste de tokens por cada puerta de release\n• Análisis de competencia asistido por LLM que alimenta la hoja de ruta",
+      agenticDevelopment: "En este proyecto:\n• Agent harness propio: subagentes, skills, hooks y memoria persistente\n• Uso Claude Code, Codex y T3 Code con un lanzador local para gestionar sesiones. Los hooks transfieren contexto entre sesiones y solicitan autorización para acciones sensibles de T3 Code.\n• Creé Equipo, un tablero Kanban donde los compañeros sin perfil técnico detallan requisitos y aportan comentarios. Una skill permite a los agentes de IA leer las tareas de producción directamente.\n• 7 servidores MCP con acceso de mínimo privilegio (Supabase, GitHub, Stripe, Context7, Chrome DevTools, Hostinger, Laravel Boost)\n• Informes de coste de tokens por cada puerta de release\n• Análisis de competencia asistido por LLM que alimenta la hoja de ruta",
       dataEngineering: "En este proyecto:\n• Ingesta semanal de datasets públicos con pg_cron y Edge Functions\n• Pipeline de importación: detección de columnas, de-duplicación de catálogo y puntuación de confianza\n• En curso: pipelines en Python que agregan datos públicos de tenis (rankings, raquetas, marcas, modelos)",
     },
     "neutral-news": {
@@ -297,9 +297,9 @@ export const es: Translations = {
     },
     prostring: {
       title: "ProString Manage - SaaS de Gestión de Talleres de Encordado y Torneos",
-      description: "Plataforma SaaS para talleres de encordado de raquetas, tiendas especializadas, clubes deportivos y equipos de torneo. Gestión de pedidos de encordado, historial de clientes y raquetas, inventario de productos, facturación y negocios multi-sede. Organización de torneos con asignación de máquinas y encordadores, estadísticas de carga y seguimiento de premios. Incluye planes de suscripción, impresión automática de recibos y etiquetas, escaneo de códigos de barras, importación de datos con matching inteligente, facturas inmutables con numeración consecutiva, MFA aplicado en la base de datos e internacionalización en 6 idiomas. Desarrollado en solitario con un agent harness propio (subagentes, skills y 7 servidores MCP).",
+      description: "Plataforma SaaS para talleres de encordado de raquetas, tiendas especializadas, clubes deportivos y equipos de torneo. Gestión de pedidos de encordado, historial de clientes y raquetas, inventario de productos, facturación y negocios multi-sede. Organización de torneos con asignación de máquinas y encordadores, estadísticas de carga y seguimiento de premios. Incluye planes de suscripción, impresión automática de recibos y etiquetas, escaneo de códigos de barras, importación de datos con matching inteligente, facturas inmutables con numeración consecutiva, MFA aplicado en la base de datos e internacionalización en 6 idiomas. Los pedidos, jugadores y bonos se sincronizan de forma incremental entre dispositivos. Los casos de soporte se actualizan en ambos sentidos entre la aplicación y el panel de administración. Desarrollado en solitario con un agent harness propio (subagentes, skills y 7 servidores MCP).",
       footer: "Proyecto Profesional Actual",
-      summary: "Plataforma SaaS para talleres de encordado, tiendas, clubes y equipos de torneo: pedidos, inventario, facturación y torneos. Desarrollada en solitario con un agent harness propio.",
+      summary: "SaaS para talleres de encordado, tiendas, clubes y torneos. Permite gestionar pedidos, inventario y facturación desde varios dispositivos, incluso sin conexión.",
       startDate: "mayo 2026",
       endDate: null
     },
@@ -356,9 +356,12 @@ export const es: Translations = {
         "• Desarrollé pipelines de datos: ingesta semanal programada de datasets públicos con pg_cron y Edge Functions, un motor de informes configurable, snapshots con retención y restauración, y un pipeline de importación con auto-detección de columnas, detección de splits, de-duplicación de catálogo y confidence scoring\n" +
         "• Entregué una UX optimizada para torneos en vivo: entrada de pedidos orientada a teclado con salto automático entre campos, impresión de recibos y etiquetas con un clic mediante QZ Tray y ESC/POS (sin diálogo de impresión del navegador) y sincronización con Supabase Realtime con caché a nivel de store\n" +
         "• Convertí la app en una PWA offline-first adaptada a móvil y tablet: pedidos de tienda, bonos y precios funcionan sin conexión; las escrituras en cola se reenvían al reconectar y los conflictos se resuelven entre dispositivos\n" +
+        "• Implementé la sincronización incremental de pedidos, jugadores y bonos. Cada dispositivo descarga solo los cambios y las eliminaciones.\n" +
+        "• Sincronicé los casos de soporte en ambos sentidos entre la aplicación y el panel de administración. Monitoricé los errores del servidor y el envío de notificaciones.\n" +
         "• Mantuve calidad y observabilidad con 2.200+ tests automatizados, 10 workflows de CI/CD en GitHub Actions, validación de migraciones desde cero, captura de errores de cliente y servidor y monitorización en producción (métricas, reglas de alerta, checks de disponibilidad); localicé la interfaz en 6 idiomas con un sistema de overrides de traducciones por tenant\n" +
-        "• Construí un agent harness propio: subagentes, skills, hooks, informes de coste de tokens por cada puerta de release, memoria persistente y un selector de elementos de la UI para dar contexto exacto de pantalla, con 7 servidores MCP (Supabase, GitHub, Stripe, Context7, Chrome DevTools, Hostinger, Laravel Boost) con acceso de mínimo privilegio\n" +
-        "• Marco la hoja de ruta combinando análisis de competencia asistido por LLM (comparativas estructuradas de funcionalidades, huecos y siguientes pasos) con mis propias ideas e interpretación; en curso: asistente RAG reforzado frente a prompt injection, importación de datos y generación de analíticas asistidas por LLM, y pipelines en Python que agregan datos públicos de tenis",
+        "• Construí un agent harness propio: subagentes, skills, hooks, informes de coste de tokens por cada puerta de release, memoria persistente y un selector de elementos de la UI para dar contexto exacto de pantalla, con 7 servidores MCP (Supabase, GitHub, Stripe, Context7, Chrome DevTools, Hostinger, Laravel Boost) con acceso de mínimo privilegio. Uso Claude Code, Codex y T3 Code con un lanzador local para gestionar sesiones. Los hooks transfieren contexto entre sesiones y solicitan autorización para acciones sensibles de T3 Code.\n" +
+        "• Creé Equipo, un tablero Kanban donde los compañeros sin perfil técnico detallan requisitos y aportan comentarios. Una skill permite a los agentes de IA leer las tareas de producción directamente.\n" +
+        "• Marco la hoja de ruta combinando análisis de competencia asistido por LLM (comparativas estructuradas de funcionalidades, huecos y siguientes pasos) con mis propias ideas e interpretación",
     }
   },
   training: {
@@ -404,7 +407,7 @@ export const es: Translations = {
   },
   aboutMeSection: {
     title: "Sobre mí",
-    personalInfo: "Me enfoco en ingeniería de software con IA aplicada y desarrollo agéntico. Mi stack principal es Python, TypeScript, Vue, Supabase y APIs de LLM. Soy el desarrollador en solitario de ProString Manage, una plataforma SaaS multi-tenant en producción para talleres de encordado y gestión de torneos, construida con un agent harness propio. Representé a mi instituto en las finales nacionales de ProgramaMe 2024 y 2025 y quedé 4º. Curso una Especialización en IA y Big Data y codesarrollo Facts: News AI Summary, una solución Android + Python con un pipeline ETL completo que genera noticias neutrales. Facts está en pausa por ahora, pero pienso continuarlo.",
+    personalInfo: "Creé ProString Manage para talleres de encordado y equipos de torneos. En pleno torneo, los pedidos no pueden depender de la conexión. Por eso la aplicación funciona sin internet y sincroniza los cambios al reconectarse. También desarrollo herramientas para mi equipo. En Equipo, nuestro tablero Kanban, mis compañeros describen los problemas con sus propias palabras y los agentes de IA consultan esos detalles mediante una skill. Trabajo con Claude Code, Codex y T3 Code y uso un lanzador local para gestionar sesiones y revisar acciones sensibles. Representé a mi instituto en las finales nacionales de ProgramaMe 2024 y 2025 y quedé 4º. Curso una Especialización en IA y Big Data y codesarrollo Facts: News AI Summary, una solución Android + Python con un pipeline ETL completo que genera noticias neutrales. Facts está en pausa por ahora, pero pienso continuarlo.",
     lifestyleInfo: "Y la segunda mejor decisión fue empezar a entrenar. Disfruto mantenerme activo y saludable, llevando un estilo de vida equilibrado.",
     musicInfo: "Escucho principalmente metal, rock, rap español, rock nacional (argentino). Y solía escuchar mucha música electrónica, ahora esa música me da nostalgia.",
     hobbiesInfo: "En cuanto a otros hobbies, solía jugar mucho Minecraft, pero no construir, ni hacer mecanismos de redstone, como muchos programadores que conozco, a mi me gustaba jugar el PvP competitivo de la 1.7.10. Pero soy una persona normal, lo juro, también disfruto de las experiencias inmersivas de un solo jugador con buenas historias y exploración de mundo abierto, como la saga de The Elder Scrolls, Red Dead Redemption, Spore, Atomic Heart, por mencionar algunos.",

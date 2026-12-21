@@ -28,6 +28,8 @@ const ExperienceSection: React.FC = () => {
         "Agent Harness",
         "MCP",
         "Claude Code",
+        "Codex",
+        "T3 Code",
         "Subagents",
         "Vue 3",
         "TypeScript",
