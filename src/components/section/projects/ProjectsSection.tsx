@@ -65,7 +65,7 @@ export default function ProjectsSection() {
       footer: t("projects.prostring.footer"),
       startDate: t("projects.prostring.startDate"),
       endDate: null,
-      image: "/images/projects/prostring.webp",
+      image: "/images/projects/prostring.svg",
       technologies: proStringTech,
       repoLink: "https://github.com/EzequielGaribotto/prostring-releases",
       websiteLink: "https://prostringmanage.com/",

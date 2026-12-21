@@ -69,7 +69,7 @@ const ExperienceSection: React.FC = () => {
         "Data Processing",
         "Git",
       ],
-      imageUrl: "/images/companies/prostring_logo.webp",
+      imageUrl: "/images/companies/prostring-outline.png",
       companyUrl: "https://prostringmanage.com/",
     },
     {
