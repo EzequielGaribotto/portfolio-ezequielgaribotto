@@ -7,7 +7,7 @@ export const en: Translations = {
   ...baseTranslations,
   meta: {
     title: "Ezequiel Garibotto - Portfolio",
-    description: "Junior Full-Stack Applied AI Developer. Built ProString Manage solo, a SaaS in production. Python, TypeScript, Vue, Supabase and LLM APIs.",
+    description: "Applied AI engineer and creator of ProString Manage. I build full-stack software and tools for teams working with AI coding agents.",
   },
   navigation: {
     profile: "Profile",
@@ -70,7 +70,7 @@ export const en: Translations = {
     title: "Ezequiel Garibotto",
     proof: "Built ProString Manage solo, a SaaS in production",
     proofLink: "ProString Manage",
-    description: "Junior Full-Stack Applied\u00a0AI Developer | AI\u00a0Engineering, Backend & Data",
+    description: "Applied AI Engineer | AI-Assisted Software Development | Full-Stack Engineering",
     photoAlt: "Photo of Ezequiel Garibotto",
     availability: "Barcelona, Spain · Open to Spain, EU and remote roles",
     scopesLabel: "Areas of work",
@@ -103,14 +103,14 @@ export const en: Translations = {
     appliedAI: "Examples from my projects:\n• Facts: LLM-generated neutral news summaries inside an Android app\n• Shopping-cart chatbot with LangGraph: intent recognition, conversation state and validation",
     aiEngineering: "Examples from my projects:\n• AI & Big Data: CNNs with Keras and PyTorch\n• House-price models (Random Forest, XGBoost, grid search) served through a Flask API\n• Facts: embeddings and semantic clustering pipeline over 10+ news feeds",
     agenticAI: "Examples from my projects:\n• None built yet\n• Planned for ProString: critical bug reports trigger an LLM-proposed fix that I review and approve, and incidents, emails and feedback get routed to the right person or group",
-    agenticDevelopment: "Examples from my projects:\n• ProString: custom agent harness with subagents, skills, hooks and persistent memory\n• 7 MCP servers under least-privilege access (Supabase, GitHub, Stripe, Context7, Chrome DevTools, Hostinger, Laravel Boost)\n• Token-cost reporting per release gate\n• LLM-assisted competitor analysis that feeds the roadmap",
+    agenticDevelopment: "Examples from my projects:\n• ProString: custom agent harness with subagents, skills, hooks and persistent memory\n• I use Claude Code, Codex and T3 Code with a local launcher for session management. Hooks transfer context between sessions and request approval for sensitive T3 Code actions.\n• Built Equipo, a Kanban board where non-technical teammates describe requirements and share feedback. A custom skill lets coding agents read production tasks directly.\n• 7 MCP servers under least-privilege access (Supabase, GitHub, Stripe, Context7, Chrome DevTools, Hostinger, Laravel Boost)\n• Token-cost reporting per release gate\n• LLM-assisted competitor analysis that feeds the roadmap",
     dataEngineering: "Examples from my projects:\n• Facts: scraping of 10+ RSS feeds and an ETL pipeline with XML parsing\n• ProString: weekly ingestion of public datasets with pg_cron and Edge Functions\n• ProString: import pipeline with column auto-detection, catalog deduplication and confidence scoring",
   },
   projectTagHints: {
     "prostring": {
       appliedAI: "In this project:\n• In progress: RAG help assistant\n• In progress: LLM-assisted data import and analytics",
       agenticAI: "In this project:\n• Planned: critical bug reports trigger an LLM-proposed fix that I review and approve\n• Planned: incidents, emails and feedback routed to the right person or group",
-      agenticDevelopment: "In this project:\n• Custom agent harness: subagents, skills, hooks and persistent memory\n• 7 MCP servers under least-privilege access (Supabase, GitHub, Stripe, Context7, Chrome DevTools, Hostinger, Laravel Boost)\n• Token-cost reporting per release gate\n• LLM-assisted competitor analysis that feeds the roadmap",
+      agenticDevelopment: "In this project:\n• Custom agent harness: subagents, skills, hooks and persistent memory\n• I use Claude Code, Codex and T3 Code with a local launcher for session management. Hooks transfer context between sessions and request approval for sensitive T3 Code actions.\n• Built Equipo, a Kanban board where non-technical teammates describe requirements and share feedback. A custom skill lets coding agents read production tasks directly.\n• 7 MCP servers under least-privilege access (Supabase, GitHub, Stripe, Context7, Chrome DevTools, Hostinger, Laravel Boost)\n• Token-cost reporting per release gate\n• LLM-assisted competitor analysis that feeds the roadmap",
       dataEngineering: "In this project:\n• Weekly ingestion of public datasets with pg_cron and Edge Functions\n• Import pipeline: column auto-detection, catalog deduplication and confidence scoring\n• In progress: Python pipelines aggregating public tennis data (rankings, racquets, brands, models)",
     },
     "neutral-news": {
@@ -296,9 +296,9 @@ export const en: Translations = {
     },
     prostring: {
       title: "ProString Manage - SaaS for Stringing Workshop & Tournament Management",
-      description: "SaaS platform for racket stringing workshops, specialized shops, sports clubs and tournament teams. Manage stringing orders, client and racket history, product inventory, invoicing, and multi-location businesses. Organize tournaments with machine and stringer assignment, workload statistics, and prize money tracking. It also has subscription plans, automated receipt and label printing, barcode scanning, data import with smart matching, immutable consecutively numbered invoices, database-enforced MFA and internationalization in 6 languages. Built solo with a custom agent harness (subagents, skills and 7 MCP servers).",
+      description: "SaaS platform for racket stringing workshops, specialized shops, sports clubs and tournament teams. Manage stringing orders, client and racket history, product inventory, invoicing, and multi-location businesses. Organize tournaments with machine and stringer assignment, workload statistics, and prize money tracking. It also has subscription plans, automated receipt and label printing, barcode scanning, data import with smart matching, immutable consecutively numbered invoices, database-enforced MFA and internationalization in 6 languages. Orders, players and vouchers sync incrementally across devices. Support cases stay in sync between the app and the admin panel. Built solo with a custom agent harness (subagents, skills and 7 MCP servers).",
       footer: "Current Professional Project",
-      summary: "SaaS platform for racket stringing workshops, shops, clubs and tournament teams: orders, inventory, invoicing and tournaments. Built solo with a custom agent harness.",
+      summary: "Offline-first SaaS for racket stringing workshops, shops, clubs and tournaments. Teams manage orders, inventory and billing across devices.",
       startDate: "May 2026",
       endDate: null
     },
@@ -355,9 +355,12 @@ export const en: Translations = {
         "• Developed data pipelines: scheduled weekly ingestion of public datasets with pg_cron and Edge Functions, a configurable report engine, retention-based snapshots with restore, and an import pipeline with column auto-detection, split detection, catalog deduplication and confidence scoring\n" +
         "• Delivered optimized UX for live tournaments: keyboard-first order entry with auto-jump between fields, one-click receipt/label printing via QZ Tray and ESC/POS (no browser print dialog) and Supabase Realtime sync with store-level caching\n" +
         "• Made the app an offline-first PWA with responsive phone/tablet layouts: shop orders, vouchers and prices work without a connection; queued writes replay on reconnect and conflicts are resolved across devices\n" +
+        "• Implemented incremental sync for orders, players and vouchers. Devices fetch only changed rows and deletions.\n" +
+        "• Synced support cases in both directions between the app and the admin panel. Monitored server errors and notification delivery.\n" +
         "• Maintained quality and observability with 2,200+ automated tests, 10 GitHub Actions CI/CD workflows, from-scratch migration validation, client/server error capture and production monitoring (metrics endpoint, alert rules, uptime checks); localized the UI in 6 languages with a per-tenant translation override system\n" +
-        "• Built a custom agent harness: subagents, skills, hooks, token-cost reporting per release gate, persistent memory and a UI element picker for exact screen context, with 7 MCP servers (Supabase, GitHub, Stripe, Context7, Chrome DevTools, Hostinger, Laravel Boost) under least-privilege access\n" +
-        "• Drive the product roadmap by combining LLM-assisted competitor analysis (structured feature comparisons, gaps and next-step insights) with my own ideas and interpretation; in progress: RAG assistant hardened against prompt injection, LLM-assisted data import and analytics, and Python pipelines aggregating public tennis data",
+        "• Built a custom agent harness: subagents, skills, hooks, token-cost reporting per release gate, persistent memory and a UI element picker for exact screen context, with 7 MCP servers (Supabase, GitHub, Stripe, Context7, Chrome DevTools, Hostinger, Laravel Boost) under least-privilege access. I use Claude Code, Codex and T3 Code with a local launcher for session management. Hooks transfer context between sessions and request approval for sensitive T3 Code actions.\n" +
+        "• Built Equipo, a Kanban board where non-technical teammates describe requirements and share feedback. A custom skill lets coding agents read production tasks directly.\n" +
+        "• Drive the product roadmap by combining LLM-assisted competitor analysis (structured feature comparisons, gaps and next-step insights) with my own ideas and interpretation",
     }
   },
   training: {
@@ -404,7 +407,7 @@ export const en: Translations = {
   },
   aboutMeSection: {
     title: "About Me",
-    personalInfo: "I focus on applied AI software engineering and agentic development. My core stack is Python, TypeScript, Vue, Supabase and LLM APIs. I'm the solo developer of ProString Manage, a multi-tenant SaaS in production for racket stringing workshops and tournament management, built with a custom agent harness. I represented my institute in the national ProgramaMe finals in 2024 and 2025 and placed 4th. I'm doing a Specialization in AI and Big Data and co-developing Facts: News AI Summary, an Android + Python solution with an end-to-end ETL pipeline that generates neutral news. Facts is paused for now, but I plan to continue it.",
+    personalInfo: "I built ProString Manage for racket stringing workshops and tournament teams. Orders need to keep moving even when the connection drops, so the app works offline and syncs changes when devices reconnect. I also build tools for the people behind the product. On Equipo, our Kanban board, teammates can explain a problem in their own words. A custom skill lets coding agents read those details directly. I use Claude Code, Codex and T3 Code, with a local launcher to manage sessions and review sensitive actions. I represented my institute in the national ProgramaMe finals in 2024 and 2025 and placed 4th. I'm doing a Specialization in AI and Big Data and co-developing Facts: News AI Summary, an Android + Python solution with an end-to-end ETL pipeline that generates neutral news. Facts is paused for now, but I plan to continue it.",
     lifestyleInfo: "And the second best decision was starting to train. I enjoy staying active and healthy, maintaining a balanced lifestyle.",
     musicInfo: "I mostly listen to metal, rock, Spanish rap, national rock (Argentinean). I used to listen to electronic music a lot, now that music gives me nostalgia.",
     hobbiesInfo: "As for other hobbies, I used to play Minecraft a lot, but not building or making redstone mechanisms like many programmers I know. I enjoyed the competitive PvP of version 1.7.10. But I'm a normal person, I swear, I also enjoy immersive single-player experiences with strong stories and open-world exploration, like The Elder Scrolls saga, Red Dead Redemption, Spore, Atomic Heart, to mention a few.",

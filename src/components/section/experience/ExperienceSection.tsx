@@ -28,6 +28,8 @@ const ExperienceSection: React.FC = () => {
         "Agent Harness",
         "MCP",
         "Claude Code",
+        "Codex",
+        "T3 Code",
         "Subagents",
         "Vue 3",
         "TypeScript",
@@ -67,7 +69,7 @@ const ExperienceSection: React.FC = () => {
         "Data Processing",
         "Git",
       ],
-      imageUrl: "/images/companies/prostring_logo.webp",
+      imageUrl: "/images/companies/prostring-outline.png",
       companyUrl: "https://prostringmanage.com/",
     },
     {

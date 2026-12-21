@@ -33,7 +33,7 @@ export default function ProjectsSection() {
   const ctennisstudioTech = ["Front-end", "React", "Next.js", "TypeScript", "TailwindCSS", "Vercel", "UI", "UX", "Responsive Design", "SEO", "Web Development", "Professional Services"];
   const shoppingCartChatbotTech = ["Applied AI", "Python", "LLM", "LangGraph", "LangChain", "Conversational AI", "Chatbot", "NLP", "AI Integration", "Pydantic", "Pytest"];
   const iaBigDataTech = ["AI Engineering", "Machine Learning", "Deep Learning", "Exploratory Data Analysis (EDA)", "Python", "scikit-learn", "XGBoost", "Random Forest", "Gradient Boosting", "Keras", "TensorFlow", "PyTorch", "Neural Networks", "Computer Vision", "Hyperparameter Tuning", "K-Means", "KNN", "Clustering", "Regression", "Predictive Modeling", "Flask", "Pandas", "Polars", "PySpark", "MongoDB", "Big Data", "Data Processing", "Data Visualization", "Data Science", "Jupyter Notebooks"];
-  const proStringTech = ["Applied AI", "Agentic AI", "Agentic Development", "Data Engineering", "Agent Harness", "MCP", "Claude Code", "Subagents", "Vue 3", "TypeScript", "Back-end", "Front-end", "Supabase", "PostgreSQL", "PL/pgSQL", "Edge Functions", "Deno", "Serverless", "RPC", "Row Level Security", "RBAC", "MFA", "Multi-tenant", "SaaS", "Stripe", "Invoicing", "pg_cron", "Realtime", "Pinia", "Vite", "Playwright", "Vitest", "GitHub Actions", "CI/CD", "Zod", "ECharts", "ESC/POS", "QZ Tray", "i18n", "UX", "UI", "CSS", "SQL", "Data Processing", "Git"];
+  const proStringTech = ["Applied AI", "Agentic AI", "Agentic Development", "Data Engineering", "Agent Harness", "MCP", "Claude Code", "Codex", "T3 Code", "Subagents", "Vue 3", "TypeScript", "Back-end", "Front-end", "Supabase", "PostgreSQL", "PL/pgSQL", "Edge Functions", "Deno", "Serverless", "RPC", "Row Level Security", "RBAC", "MFA", "Multi-tenant", "SaaS", "Stripe", "Invoicing", "pg_cron", "Realtime", "Pinia", "Vite", "Playwright", "Vitest", "GitHub Actions", "CI/CD", "Zod", "ECharts", "ESC/POS", "QZ Tray", "i18n", "UX", "UI", "CSS", "SQL", "Data Processing", "Git"];
 
   const projects: Project[] = [
     {
@@ -65,7 +65,7 @@ export default function ProjectsSection() {
       footer: t("projects.prostring.footer"),
       startDate: t("projects.prostring.startDate"),
       endDate: null,
-      image: "/images/projects/prostring.webp",
+      image: "/images/projects/prostring.svg",
       technologies: proStringTech,
       repoLink: "https://github.com/EzequielGaribotto/prostring-releases",
       websiteLink: "https://prostringmanage.com/",

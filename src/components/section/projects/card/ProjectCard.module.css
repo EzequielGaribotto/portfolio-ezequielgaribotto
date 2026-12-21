@@ -79,7 +79,7 @@
 
 /* The dot stays with the status, so a wrapped date never starts a line with it */
 .fileStatus:not(:last-child)::after {
-  content: "·";
+  content: "\00b7";
   margin-left: 0.6rem;
   color: var(--foreground-muted);
   font-weight: 400;
@@ -552,4 +552,22 @@
     align-items: center;
     min-height: 44px;
   }
+}
+
+.projectImageWrapper:has(img[src$="/projects/prostring.svg"]) {
+  background: #202124;
+}
+
+.projectImageWrapper img[src$="/projects/prostring.svg"] {
+  border-radius: 0;
+  height: auto;
+  object-fit: contain;
+}
+
+.proStringIcon {
+  flex: 0 0 1.25em;
+  height: 1.25em;
+  margin: 0.175em 0.5rem 0 0;
+  background: currentColor;
+  mask: url("/images/companies/prostring.svg") center / contain no-repeat;
 }

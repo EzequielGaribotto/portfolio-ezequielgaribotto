@@ -45,7 +45,7 @@ export function generateMetadata(): Metadata {
     url: '/og-image.jpg',
     width: 1200,
     height: 627,
-    alt: 'Ezequiel Garibotto, Junior Full-Stack Applied AI Developer',
+    alt: 'Ezequiel Garibotto, Applied AI Engineer',
   };
 
   return {

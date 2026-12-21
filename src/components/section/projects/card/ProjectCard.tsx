@@ -219,6 +219,8 @@ export default function ProjectCard({ project, searchTerm = '', externalHighligh
   // Function to get the appropriate icon based on project ID
   const getProjectIcon = () => {
     switch (project.id) {
+      case 'prostring':
+        return <span aria-hidden="true" className={styles.proStringIcon} />;
       case 'neutral-news':
         return <FaNewspaper className="mr-2 text-primary" />;
       case 'eulix':
